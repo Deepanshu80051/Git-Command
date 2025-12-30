@@ -1,0 +1,225 @@
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~
+$ cd oneDrive
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive
+$ cd Desktop
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop
+$ mkdir git-practice
+bash: $'\302\226mkdir': command not found
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop
+$ mkdir gitPractice
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop
+$ ls
+ AdvanceJava/       Css_practice/                                                       'JavaBasic Ques
+ Assignment/        DAY4/                                                                Js_practice/
+ Assignment1.txt    DSA/                                                                 Library-manage
+ BackendPractice/   Discord.lnk*                                                        'MinGW Installe
+ C/                'Eclipse IDE for Enterprise Java and Web Developers - 2025-09.lnk'*   MongoDBCompass
+ C#.txt            'Excel ebook.pdf'                                                     Notes-java/
+ C-Assigment/       Express/                                                            'Oops Question'
+ CCEE-Topic/        ExpressMongoDb/                                                      PaperOne/
+ CoreJava/         'GitHub Desktop.lnk'*                                                 Postman.lnk*
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop
+$ cd gitPractice
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice
+$ git init
+Initialized empty Git repository in C:/Users/HimSe/OneDrive/Desktop/gitPractice/.git/
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (master)
+$ git status
+bash: $'\302\203git': command not found
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (master)
+$ git status
+On branch master
+
+No commits yet
+
+nothing to commit (create/copy files and use "git add" to track)
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (master)
+$ touch file1.txt
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (master)
+$ echo "my name is Deepanshu Shekhar Tiwari" >file1,txt
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (master)
+$ git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        file1,txt
+        file1.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (master)
+$ git add file1.txt
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (master)
+$ git commit -m "commit the file"
+[master (root-commit) 80d521f] commit the file
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 file1.txt
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (master)
+$ echo "adding second line" > file1.txt
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (master)
+$ git diff
+warning: in the working copy of 'file1.txt', LF will be replaced by CRLF the next time Git touches it
+diff --git a/file1.txt b/file1.txt
+index e69de29..fadcaf2 100644
+--- a/file1.txt
++++ b/file1.txt
+@@ -0,0 +1 @@
++adding second line
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (master)
+$ git add file1.txt
+warning: in the working copy of 'file1.txt', LF will be replaced by CRLF the next time Git touches it
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (master)
+$ git add .
+warning: in the working copy of 'file1,txt', LF will be replaced by CRLF the next time Git touches it
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (master)
+$ git add file1.txt
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (master)
+$ git add file1.txt
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (master)
+$ git add file1.txt
+.git/      file1,txt  file1.txt
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (master)
+$ git add file1.txt    git commit -m "update commit"
+error: unknown switch `m'
+usage: git add [<options>] [--] <pathspec>...
+
+    -n, --dry-run         dry run
+    -v, --verbose         be verbose
+
+    -i, --interactive     interactive picking
+    -p, --patch           select hunks interactively
+    -e, --edit            edit current diff and apply
+    -f, --force           allow adding otherwise ignored files
+    -u, --update          update tracked files
+    --renormalize         renormalize EOL of tracked files (implies -u)
+    -N, --intent-to-add   record only the fact that the path will be added later
+    -A, --all             add changes from all tracked and untracked files
+    --ignore-removal      ignore paths removed in the working tree (same as --no-all)
+    --refresh             don't add, only refresh the index
+    --ignore-errors       just skip files which cannot be added because of errors
+    --ignore-missing      check if - even missing - files are ignored in dry run
+    --sparse              allow updating entries outside of the sparse-checkout cone
+    --chmod (+|-)x        override the executable bit of the listed files
+    --pathspec-from-file <file>
+                          read pathspec from file
+    --pathspec-file-nul   with --pathspec-from-file, pathspec elements are separated with NUL character
+
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (master)
+$  git commit -m "update 2 line add commit"
+[master 484296d] update 2 line add commit
+ 2 files changed, 2 insertions(+)
+ create mode 100644 file1,txt
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (master)
+$ git log
+commit 484296d89eae534c4ed153a4a1b0039165a9ba8e (HEAD -> master)
+Author: Deepanshu80051 <deepanshushekhartiwari@gmail.com>
+Date:   Tue Dec 30 15:17:46 2025 +0530
+
+    update 2 line add commit
+
+commit 80d521fa1ce56e122c3637a30fbc37638179688c
+Author: Deepanshu80051 <deepanshushekhartiwari@gmail.com>
+Date:   Tue Dec 30 15:13:29 2025 +0530
+
+    commit the file
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (master)
+$ git branch feature
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (master)
+$ git switch feature
+Switched to branch 'feature'
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (feature)
+$ touch file2.txt
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (feature)
+$ echo "this is second file" > file2.txt
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (feature)
+$ git add file2.txt
+warning: in the working copy of 'file2.txt', LF will be replaced by CRLF the next time Git touches it
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (feature)
+$ git add file2.txt
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (feature)
+$ git commit -m "this is second commit"
+[feature 24d3a81] this is second commit
+ 1 file changed, 1 insertion(+)
+ create mode 100644 file2.txt
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (feature)
+$ git switch main
+fatal: invalid reference: main
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (feature)
+$ git switch main
+fatal: invalid reference: main
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (feature)
+$ git switch master
+Switched to branch 'master'
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (master)
+$ git switch master
+Already on 'master'
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (master)
+$ git merge feature
+Updating 484296d..24d3a81
+Fast-forward
+ file2.txt | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 file2.txt
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (master)
+$ git log
+commit 24d3a812445d5f8178a47bd8c47ce726ba9f2bf1 (HEAD -> master, feature)
+Author: Deepanshu80051 <deepanshushekhartiwari@gmail.com>
+Date:   Tue Dec 30 15:21:06 2025 +0530
+
+    this is second commit
+
+commit 484296d89eae534c4ed153a4a1b0039165a9ba8e
+Author: Deepanshu80051 <deepanshushekhartiwari@gmail.com>
+Date:   Tue Dec 30 15:17:46 2025 +0530
+
+    update 2 line add commit
+
+commit 80d521fa1ce56e122c3637a30fbc37638179688c
+Author: Deepanshu80051 <deepanshushekhartiwari@gmail.com>
+Date:   Tue Dec 30 15:13:29 2025 +0530
+
+    commit the file
+
+HimSe@LAPTOP-AA05CJRT MINGW64 ~/oneDrive/Desktop/gitPractice (master)
+$
+
+
